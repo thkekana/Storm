@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The Bag Vault — lease authenticated designer bags, hire pieces for productions, or earn from your collection." />
+  <title>The Bag Vault — Designer bags, in circulation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Italiana&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="announcement">
+    <p>Complimentary insured delivery on memberships</p>
+    <button class="announcement-close" aria-label="Dismiss announcement">×</button>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <a class="wordmark" href="#home" aria-label="The Bag Vault home">
+      <span class="wordmark-mark">TBV</span>
+      <span>THE BAG VAULT</span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#collection">Collection</a>
+      <a href="#membership">Membership</a>
+      <a href="#professional">For productions</a>
+      <a href="#provider">List your bag</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button search-trigger" aria-label="Search the collection">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+      </button>
+      <button class="text-button sign-in-trigger">Sign in</button>
+      <button class="bag-button reservation-trigger" aria-label="Open reservation bag">
+        Bag <span class="bag-count">0</span>
+      </button>
+      <button class="menu-button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <nav aria-label="Mobile navigation">
+      <a href="#collection">Collection <span>01</span></a>
+      <a href="#membership">Membership <span>02</span></a>
+      <a href="#professional">For productions <span>03</span></a>
+      <a href="#provider">List your bag <span>04</span></a>
+    </nav>
+    <button class="button button-dark sign-in-trigger">Sign in</button>
+  </div>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">AUTHENTICATED · INSURED · CIRCULAR</p>
+        <h1>Carry the icon.<br /><em>Not the <br class="mobile-only-break" />commitment.</em></h1>
+        <p class="hero-intro">A private collection of the world’s most sought-after bags, available to lease for everyday moments, campaign sets, and the screen.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#collection">Explore the collection</a>
+          <a class="text-link" href="#provider">Earn from your wardrobe <span>↗</span></a>
+        </div>
+        <div class="hero-proof">
+          <div><strong>100%</strong><span>authenticated</span></div>
+          <div><strong>48h</strong><span>insured delivery</span></div>
+          <div><strong>4.9</strong><span>member rating</span></div>
+        </div>
+      </div>
+      <div class="hero-visual reveal reveal-delay">
+        <div class="hero-image-wrap">
+          <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=1400&q=88" alt="Red structured handbag displayed in a boutique" />
+          <div class="image-tag">
+            <span>Now in the vault</span>
+            <strong>Timeless top handles</strong>
+          </div>
+        </div>
+        <span class="vertical-caption">THE PRIVATE COLLECTION · 2026</span>
+      </div>
+    </section>
+
+    <section class="pathways section-pad" aria-labelledby="pathways-title">
+      <div class="section-heading centered reveal">
+        <p class="eyebrow">ONE VAULT, THREE WAYS IN</p>
+        <h2 id="pathways-title">What brings you here?</h2>
+      </div>
+      <div class="pathway-grid">
+        <article class="pathway-card reveal">
+          <span class="path-number">01</span>
+          <div class="path-icon" aria-hidden="true">◇</div>
+          <h3>Lease for yourself</h3>
+          <p>Make a new icon part of your rotation. Flexible memberships, insured delivery and effortless swaps.</p>
+          <a href="#collection">Browse personal leases <span>→</span></a>
+        </article>
+        <article class="pathway-card featured reveal reveal-delay">
+          <span class="path-number">02</span>
+          <div class="path-icon" aria-hidden="true">✦</div>
+          <h3>Source for a production</h3>
+          <p>Pull one piece or a full edit for editorial, advertising, film and television, with production-ready service.</p>
+          <a href="#professional">Start a project brief <span>→</span></a>
+        </article>
+        <article class="pathway-card reveal reveal-delay-2">
+          <span class="path-number">03</span>
+          <div class="path-icon" aria-hidden="true">○</div>
+          <h3>List your collection</h3>
+          <p>Turn the bags resting in your wardrobe into managed monthly income, while keeping control of availability.</p>
+          <a href="#provider">Become a provider <span>→</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="collection section-pad" id="collection" aria-labelledby="collection-title">
+      <div class="section-heading split reveal">
+        <div>
+          <p class="eyebrow">THE CURRENT EDIT</p>
+          <h2 id="collection-title">Inside the vault</h2>
+        </div>
+        <p>Authenticated signatures selected for their craft, condition and cultural staying power.</p>
+      </div>
+
+      <div class="collection-toolbar reveal">
+        <div class="filter-tabs" role="tablist" aria-label="Collection categories">
+          <button class="filter-tab active" data-filter="all" role="tab">All bags</button>
+          <button class="filter-tab" data-filter="new" role="tab">New in</button>
+          <button class="filter-tab" data-filter="icon" role="tab">Icons</button>
+          <button class="filter-tab" data-filter="evening" role="tab">Evening</button>
+        </div>
+        <button class="filter-button" id="open-filters">Filters <span>＋</span></button>
+      </div>
+
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      <div class="collection-footer reveal">
+        <button class="button button-outline" id="show-all-products">View the full collection</button>
+        <p><span class="live-dot"></span> 38 pieces available this week</p>
+      </div>
+    </section>
+
+    <section class="process section-pad" aria-labelledby="process-title">
+      <div class="process-image reveal">
+        <img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=1200&q=86" alt="Black quilted handbag displayed in a boutique" />
+        <div class="process-stamp"><span>TBV</span><small>VERIFIED<br />AUTHENTIC</small></div>
+      </div>
+      <div class="process-copy reveal reveal-delay">
+        <p class="eyebrow">PERSONAL LEASING</p>
+        <h2>A new bag,<br /><em>on your terms.</em></h2>
+        <ol class="steps">
+          <li><span>01</span><div><h3>Choose your membership</h3><p>Select a plan that fits the pieces and pace you want.</p></div></li>
+          <li><span>02</span><div><h3>Reserve your bag</h3><p>Browse live availability and choose your delivery date.</p></div></li>
+          <li><span>03</span><div><h3>Wear, return or swap</h3><p>Keep it for your lease window, then return or choose again.</p></div></li>
+        </ol>
+        <a class="text-link" href="#membership">Compare memberships <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="professional section-pad" id="professional" aria-labelledby="professional-title">
+      <div class="professional-intro reveal">
+        <p class="eyebrow light">THE PRODUCTION DESK</p>
+        <h2 id="professional-title">The right piece<br /><em>for every frame.</em></h2>
+        <p>Dedicated sourcing for stylists, creative agencies, publishers and productions. Pull individual pieces or build a multi-bag edit with one insured booking.</p>
+        <div class="professional-for">
+          <span>EDITORIAL</span><span>ADVERTISING</span><span>FILM</span><span>TELEVISION</span>
+        </div>
+      </div>
+      <div class="professional-panel reveal reveal-delay">
+        <div class="panel-top">
+          <span>PROFESSIONAL HIRE</span>
+          <span>PAY PER PROJECT</span>
+        </div>
+        <h3>Tell us what you’re creating.</h3>
+        <form id="project-form">
+          <div class="field-row">
+            <label>Project type
+              <select name="projectType" required>
+                <option value="">Choose one</option>
+                <option>Editorial</option><option>Advertising</option><option>Film</option><option>Television</option><option>Other</option>
+              </select>
+            </label>
+            <label>Shoot date
+              <input type="date" name="shootDate" required />
+            </label>
+          </div>
+          <label>What are you looking for?
+            <textarea name="brief" rows="3" placeholder="e.g. Two sculptural black bags for a studio campaign…" required></textarea>
+          </label>
+          <div class="panel-bottom">
+            <p>We usually respond<br />within one working day.</p>
+            <button class="button button-light" type="submit">Start my brief</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="membership section-pad" id="membership" aria-labelledby="membership-title">
+      <div class="section-heading centered reveal">
+        <p class="eyebrow">MEMBERSHIP</p>
+        <h2 id="membership-title">Your wardrobe, expanded.</h2>
+        <p>Pause or change your plan at any time. Every lease includes authentication, insurance and care.</p>
+      </div>
+      <div class="pricing-grid">
+        <article class="pricing-card reveal">
+          <div class="plan-top"><p>THE EDIT</p><span>Essential signatures</span></div>
+          <div class="price"><span>R</span><strong>1,450</strong><small>/ month</small></div>
+          <ul><li>One bag at a time</li><li>Grade C & selected B access</li><li>One swap every month</li><li>Insured door-to-door delivery</li></ul>
+          <button class="button button-outline choose-plan" data-plan="The Edit">Choose The Edit</button>
+        </article>
+        <article class="pricing-card recommended reveal reveal-delay">
+          <div class="recommend-label">MOST LOVED</div>
+          <div class="plan-top"><p>THE ICON</p><span>The full rotation</span></div>
+          <div class="price"><span>R</span><strong>2,850</strong><small>/ month</small></div>
+          <ul><li>One bag at a time</li><li>Grade A, B & C access</li><li>Two swaps every month</li><li>Priority access to new arrivals</li></ul>
+          <button class="button button-dark choose-plan" data-plan="The Icon">Choose The Icon</button>
+        </article>
+        <article class="pricing-card reveal reveal-delay-2">
+          <div class="plan-top"><p>THE ARCHIVE</p><span>Rare and exceptional</span></div>
+          <div class="price"><span>R</span><strong>4,900</strong><small>/ month</small></div>
+          <ul><li>Two bags at a time</li><li>Complete vault access</li><li>Four swaps every month</li><li>Dedicated wardrobe concierge</li></ul>
+          <button class="button button-outline choose-plan" data-plan="The Archive">Choose The Archive</button>
+        </article>
+      </div>
+      <p class="pricing-note">Professional hires are quoted per project and do not require membership. <a href="#professional">Visit the Production Desk →</a></p>
+    </section>
+
+    <section class="provider" id="provider" aria-labelledby="provider-title">
+      <div class="provider-copy section-pad reveal">
+        <p class="eyebrow light">FOR BAG OWNERS</p>
+        <h2 id="provider-title">Your collection<br />should be <em>working.</em></h2>
+        <p>We authenticate, photograph, insure, store and manage every booking. You decide when your bag is available and earn each time it leaves the vault.</p>
+        <div class="provider-benefits">
+          <div><strong>Up to 70%</strong><span>of every hire fee</span></div>
+          <div><strong>Full control</strong><span>of your calendar</span></div>
+          <div><strong>Fully insured</strong><span>while in our care</span></div>
+        </div>
+        <button class="button button-light provider-trigger">Value my bag</button>
+      </div>
+      <div class="provider-estimator reveal reveal-delay">
+        <div class="estimator-card">
+          <div class="estimator-heading"><span>EARNINGS ESTIMATOR</span><span>01 / 03</span></div>
+          <h3>What’s in your wardrobe?</h3>
+          <label>Designer
+            <select id="estimator-brand"><option>Chanel</option><option>Louis Vuitton</option><option>Gucci</option><option>Prada</option><option>Saint Laurent</option><option>Bottega Veneta</option><option>Other</option></select>
+          </label>
+          <label>Estimated retail value
+            <input type="range" id="value-range" min="10000" max="150000" step="5000" value="55000" />
+          </label>
+          <div class="range-labels"><span>R10k</span><strong id="range-value">R55,000</strong><span>R150k+</span></div>
+          <div class="estimate-result"><span>ESTIMATED MONTHLY EARNING</span><strong id="earning-value">R3,850 – R5,500</strong><small>Based on 2–3 hires per month</small></div>
+          <button class="button button-dark provider-trigger">Submit for appraisal</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust section-pad" aria-label="Our standards">
+      <div class="trust-item reveal"><span class="trust-icon">✦</span><h3>Expert authentication</h3><p>Every piece is inspected by specialists before entering the collection.</p></div>
+      <div class="trust-item reveal reveal-delay"><span class="trust-icon">⌁</span><h3>Insured, always</h3><p>From our vault to your door and back, every movement is covered.</p></div>
+      <div class="trust-item reveal reveal-delay-2"><span class="trust-icon">♲</span><h3>Fashion in circulation</h3><p>More wears per piece means more value with less new consumption.</p></div>
+    </section>
+
+    <section class="journal section-pad" aria-labelledby="journal-title">
+      <div class="section-heading split reveal">
+        <div><p class="eyebrow">NOTES FROM THE VAULT</p><h2 id="journal-title">Stories worth carrying</h2></div>
+        <a class="text-link" href="#journal">View the journal <span>→</span></a>
+      </div>
+      <div class="journal-grid">
+        <article class="journal-card reveal"><img src="https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=84" alt="A curated selection of handbags" /><p>THE COLLECTOR’S GUIDE</p><h3>Five bags that hold their cultural value</h3><a href="#journal">Read story →</a></article>
+        <article class="journal-card reveal reveal-delay"><img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=84" alt="Leather bag in a studio setting" /><p>BEHIND THE SCENES</p><h3>How a production pull moves through the vault</h3><a href="#journal">Read story →</a></article>
+        <article class="journal-card reveal reveal-delay-2"><img src="https://images.unsplash.com/photo-1559563458-527698bf5295?auto=format&fit=crop&w=900&q=84" alt="Neutral designer bag" /><p>CARE & CRAFT</p><h3>The quiet science of keeping leather beautiful</h3><a href="#journal">Read story →</a></article>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div><p class="eyebrow light">THE VAULT LIST</p><h2>New arrivals. Private access.<br />No clutter.</h2></div>
+      <form id="newsletter-form"><label class="sr-only" for="newsletter-email">Email address</label><input id="newsletter-email" type="email" placeholder="Email address" required /><button type="submit">Join the list <span>→</span></button></form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand"><a class="wordmark inverted" href="#home"><span class="wordmark-mark">TBV</span><span>THE BAG VAULT</span></a><p>Designer bags, in circulation.</p><div class="socials"><a href="#instagram" aria-label="Instagram">IG</a><a href="#pinterest" aria-label="Pinterest">P</a><a href="#tiktok" aria-label="TikTok">TK</a></div></div>
+    <div class="footer-links"><div><h3>EXPLORE</h3><a href="#collection">Collection</a><a href="#membership">Membership</a><a href="#professional">Production hire</a><a href="#provider">List your bag</a></div><div><h3>SUPPORT</h3><a href="#faq">How it works</a><a href="#authentication">Authentication</a><a href="#delivery">Delivery & returns</a><a href="#contact">Contact us</a></div><div><h3>LEGAL</h3><a href="#terms">Terms</a><a href="#privacy">Privacy</a><a href="#insurance">Insurance</a><a href="#accessibility">Accessibility</a></div></div>
+    <div class="footer-bottom"><span>© 2026 THE BAG VAULT</span><span>JOHANNESBURG · CAPE TOWN · NATIONWIDE</span><button id="back-to-top">BACK TO TOP ↑</button></div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="drawer filter-drawer" id="filter-drawer" aria-hidden="true" aria-labelledby="filter-title">
+    <div class="drawer-header"><h2 id="filter-title">Refine the edit</h2><button class="drawer-close" aria-label="Close filters">×</button></div>
+    <div class="drawer-content">
+      <fieldset><legend>Designer</legend><label><input type="checkbox" value="Chanel" class="brand-filter" /> Chanel</label><label><input type="checkbox" value="Louis Vuitton" class="brand-filter" /> Louis Vuitton</label><label><input type="checkbox" value="Gucci" class="brand-filter" /> Gucci</label><label><input type="checkbox" value="Prada" class="brand-filter" /> Prada</label><label><input type="checkbox" value="Bottega Veneta" class="brand-filter" /> Bottega Veneta</label></fieldset>
+      <fieldset><legend>Colour</legend><div class="swatches"><button style="--swatch:#111" aria-label="Black"></button><button style="--swatch:#b88b69" aria-label="Tan"></button><button style="--swatch:#ddd5c8" aria-label="Cream"></button><button style="--swatch:#7f1017" aria-label="Red"></button><button style="--swatch:#78929a" aria-label="Blue"></button></div></fieldset>
+      <fieldset><legend>Monthly lease</legend><input id="price-filter" type="range" min="1000" max="5000" value="5000" step="250" /><div class="range-labels"><span>R1,000</span><strong id="price-filter-value">Up to R5,000</strong></div></fieldset>
+    </div>
+    <div class="drawer-footer"><button class="text-button" id="clear-filters">Clear all</button><button class="button button-dark" id="apply-filters">Show pieces</button></div>
+  </aside>
+
+  <aside class="drawer reservation-drawer" id="reservation-drawer" aria-hidden="true" aria-labelledby="reservation-title">
+    <div class="drawer-header"><h2 id="reservation-title">Your reservation</h2><button class="drawer-close" aria-label="Close reservation">×</button></div>
+    <div class="drawer-content" id="reservation-content"><div class="empty-state"><span>◇</span><h3>Your bag is empty</h3><p>Save a piece from the collection to begin your reservation.</p><a class="button button-outline drawer-close-link" href="#collection">Explore the collection</a></div></div>
+    <div class="drawer-footer reservation-checkout hidden"><span><small>ESTIMATED TOTAL</small><strong id="reservation-total">R0</strong></span><button class="button button-dark" id="checkout-button">Continue</button></div>
+  </aside>
+
+  <div class="modal product-modal" id="product-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modal-product-name">
+    <button class="modal-close" aria-label="Close product details">×</button>
+    <div class="modal-product-image"><img id="modal-product-image" src="" alt="" /><span id="modal-product-grade"></span></div>
+    <div class="modal-product-copy">
+      <p class="eyebrow" id="modal-product-brand"></p><h2 id="modal-product-name"></h2><p class="modal-product-description" id="modal-product-description"></p>
+      <div class="hire-toggle"><button class="active" data-hire="personal">Personal lease</button><button data-hire="professional">Production hire</button></div>
+      <div class="modal-price" id="modal-price"></div>
+      <div class="date-fields"><label>From<input type="date" id="lease-from" /></label><label>Until<input type="date" id="lease-until" /></label></div>
+      <div class="availability"><span class="live-dot"></span> Available for selected dates</div>
+      <button class="button button-dark full-width" id="add-reservation">Add to reservation</button>
+      <ul class="product-assurances"><li>Authenticated by The Bag Vault</li><li>Insured delivery and return</li><li>Professionally cleaned between leases</li></ul>
+    </div>
+  </div>
+
+  <div class="modal auth-modal" id="auth-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="auth-title">
+    <button class="modal-close" aria-label="Close sign in">×</button>
+    <div class="auth-copy"><p class="eyebrow light">WELCOME TO THE VAULT</p><h2>More than a wardrobe.<br /><em>A way in.</em></h2></div>
+    <div class="auth-form-wrap"><h2 id="auth-title">Sign in</h2><p>Access your leases, production pulls or provider dashboard.</p><form id="auth-form"><label>Email address<input type="email" required placeholder="you@example.com" /></label><label>Password<input type="password" required placeholder="••••••••" /></label><div class="auth-options"><label><input type="checkbox" /> Remember me</label><a href="#forgot">Forgot password?</a></div><button class="button button-dark full-width" type="submit">Sign in</button></form><div class="or"><span>or continue with</span></div><div class="social-auth"><button>Google</button><button>Apple</button></div><p class="auth-switch">New to The Bag Vault? <a href="#signup">Create an account</a></p></div>
+  </div>
+
+  <div class="modal provider-modal" id="provider-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="provider-modal-title">
+    <button class="modal-close" aria-label="Close appraisal form">×</button>
+    <div class="provider-modal-head"><p class="eyebrow light">PRIVATE APPRAISAL</p><h2 id="provider-modal-title">Let’s meet<br />your bag.</h2><p>Share a few details. Our team will return with an indicative grade and earning range.</p></div>
+    <form id="provider-form"><div class="field-row"><label>Designer<input required name="brand" placeholder="e.g. Chanel" /></label><label>Model<input required name="model" placeholder="e.g. Classic Flap" /></label></div><div class="field-row"><label>Year purchased<input type="number" name="year" min="1980" max="2026" placeholder="2021" /></label><label>Condition<select name="condition"><option>Excellent</option><option>Very good</option><option>Good</option></select></label></div><label>Your email<input required type="email" name="email" placeholder="you@example.com" /></label><label class="consent"><input type="checkbox" name="professional" /> I’m open to approved editorial, advertising, film and television hires.</label><button class="button button-dark full-width" type="submit">Request my appraisal</button></form>
+  </div>
+
+  <div class="search-panel" id="search-panel" aria-hidden="true">
+    <button class="search-close" aria-label="Close search">×</button>
+    <p class="eyebrow">SEARCH THE VAULT</p>
+    <div class="search-input-wrap"><input id="search-input" type="search" placeholder="Try “black evening bag”" aria-label="Search bags" /><span>↵</span></div>
+    <div id="search-results"><p>Popular now</p><div class="search-chips"><button>Chanel</button><button>Evening bags</button><button>New arrivals</button><button>Under R2,000</button></div></div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"><span class="toast-icon">✓</span><div><strong id="toast-title">Saved</strong><p id="toast-message">Your update was saved.</p></div></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
